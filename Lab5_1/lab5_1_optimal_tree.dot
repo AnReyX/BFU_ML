@@ -1,0 +1,33 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label=<Glucose &le; 132.5<br/>gini = 0.454<br/>samples = 537<br/>value = [350, 187]<br/>class = Healthy>, fillcolor="#f3c4a3"] ;
+1 [label=<Age &le; 29.5<br/>gini = 0.323<br/>samples = 370<br/>value = [295, 75]<br/>class = Healthy>, fillcolor="#eca16b"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label=<BMI &le; 45.4<br/>gini = 0.186<br/>samples = 212<br/>value = [190, 22]<br/>class = Healthy>, fillcolor="#e89050"] ;
+1 -> 2 ;
+3 [label=<gini = 0.151<br/>samples = 206<br/>value = [189, 17]<br/>class = Healthy>, fillcolor="#e78c4b"] ;
+2 -> 3 ;
+4 [label=<gini = 0.278<br/>samples = 6<br/>value = [1, 5]<br/>class = Diabetes>, fillcolor="#61b1ea"] ;
+2 -> 4 ;
+5 [label=<BMI &le; 26.9<br/>gini = 0.446<br/>samples = 158<br/>value = [105, 53]<br/>class = Healthy>, fillcolor="#f2c19d"] ;
+1 -> 5 ;
+6 [label=<gini = 0.117<br/>samples = 32<br/>value = [30, 2]<br/>class = Healthy>, fillcolor="#e78946"] ;
+5 -> 6 ;
+7 [label=<gini = 0.482<br/>samples = 126<br/>value = [75, 51]<br/>class = Healthy>, fillcolor="#f7d7c0"] ;
+5 -> 7 ;
+8 [label=<BMI &le; 29.95<br/>gini = 0.442<br/>samples = 167<br/>value = [55, 112]<br/>class = Diabetes>, fillcolor="#9acdf2"] ;
+0 -> 8 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+9 [label=<Glucose &le; 151.5<br/>gini = 0.476<br/>samples = 41<br/>value = [25, 16]<br/>class = Healthy>, fillcolor="#f6d2b8"] ;
+8 -> 9 ;
+10 [label=<gini = 0.34<br/>samples = 23<br/>value = [18, 5]<br/>class = Healthy>, fillcolor="#eca470"] ;
+9 -> 10 ;
+11 [label=<gini = 0.475<br/>samples = 18<br/>value = [7, 11]<br/>class = Diabetes>, fillcolor="#b7dbf6"] ;
+9 -> 11 ;
+12 [label=<Glucose &le; 155.5<br/>gini = 0.363<br/>samples = 126<br/>value = [30, 96]<br/>class = Diabetes>, fillcolor="#77bced"] ;
+8 -> 12 ;
+13 [label=<gini = 0.468<br/>samples = 59<br/>value = [22, 37]<br/>class = Diabetes>, fillcolor="#afd7f4"] ;
+12 -> 13 ;
+14 [label=<gini = 0.21<br/>samples = 67<br/>value = [8, 59]<br/>class = Diabetes>, fillcolor="#54aae9"] ;
+12 -> 14 ;
+}
